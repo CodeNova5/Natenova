@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
       
       const name = document.getElementById('name').value;
       const message = document.getElementById('message').value;
-      const phone = '2349150972709';
+      const phone = '2348126294530';
 
       const encodedMessage = encodeURIComponent(`Hello, I'm ${name}. ${message}`);
       window.open(`https://wa.me/${phone}?text=${encodedMessage}`, '_blank');
